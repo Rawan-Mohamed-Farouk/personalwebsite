@@ -1,7 +1,6 @@
 # Rawan Mohamed Farouk — Portfolio
-https://rawan-portfolio.vercel.app
 A modern, editorial-style portfolio built with Next.js.
-
+https://personalwebsite-liard-three.vercel.app/#about
 ## 🚀 Deploy to Vercel 
 
 ### Option A: Deploy via Vercel CLI
